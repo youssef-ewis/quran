@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المنصة القرآنية الرقمية | المطور يوسف عويس</title>
+    <!-- استدعاء خطوط جوجل الفخمة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- استدعاء مكتبة الأيقونات الاحترافية لمنع أي خطأ في العلامات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-gradient: radial-gradient(circle at center, #0f1c3f 0%, #070b19 100%);
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --card-hover: rgba(56, 189, 248, 0.08);
+            --primary: #38bdf8;
+            --gold: #fbbf24;
+            --text-main: #f8fafc;
+            --text-sub: #94a3b8;
+            --glass-border: rgba(255, 255, 255, 0.08);
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* 🔥 التصميم الخرافي المطور لاسم البطل يوسف عويس 🔥 */
+        .developer-premium-zone {
+            margin-top: 25px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .developer-signature {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.8), rgba(30, 41, 59, 0.5));
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            padding: 12px 35px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.15);
+            animation: superGlow 4s infinite ease-in-out;
+        }
+
+        .developer-signature i {
+            color: var(--gold);
+            font-size: 1.2rem;
+            animation: spinIcon 6s infinite linear;
+        }
+
+        .developer-signature span {
+            font-weight: 800;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, #fff, var(--primary), var(--gold), #fff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shineText 3s linear infinite;
+        }
+
+        /* حركات التوهج الخرافية */
+        @keyframes superGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.3); }
+            50% { box-shadow: 0 0 35px rgba(251, 191, 36, 0.3); border-color: var(--gold); }
+        }
+
+        @keyframes shineText {
+            to { background-position: 200% center; }
+        }
+
+        @keyframes spinIcon {
+            0% { transform: rotate(0deg); }
+            50% { transform: rotate(180deg); scale: 1.2; }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* قسم العناوين والترتيب الاحترافي للكلام */
+        .header-section {
+            text-align: center;
+            margin: 30px 0 40px 0;
+            max-width: 700px;
+            padding: 0 20px;
+        }
+
+        .header-section h1 {
+            font-family: 'Cairo', sans-serif;
+            font-weight: 800;
+            font-size: 3rem;
+            margin: 0 0 12px 0;
+            background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 50%, var(--primary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .header-section p {
+            font-size: 1.2rem;
+            color: var(--text-sub);
+            margin: 0;
+            font-weight: 300;
+            line-height: 1.6;
+        }
+
+        /* لوحة التحكم والبحث الذكي */
+        .dashboard-controls {
+            width: 90%;
+            max-width: 900px;
+            background: rgba(15, 23, 42, 0.4);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            padding: 30px;
+            border-radius: 24px;
+            margin-bottom: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        @media (max-width: 650px) {
+            .dashboard-controls { grid-template-columns: 1fr; padding: 20px; }
+        }
+
+        .input-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .input-wrapper label {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        select, .custom-search {
+            background: #090f20;
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 16px;
+            border-radius: 14px;
+            font-size: 1.05rem;
+            outline: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-family: 'Cairo', sans-serif;
+        }
+
+        select:focus, .custom-search:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(56, 189, 248, 0.2);
+            background: #0d152d;
+        }
+
+        /* شبكة عرض سور المصحف الفاخرة */
+        .quran-grid {
+            width: 90%;
+            max-width: 900px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 140px;
+        }
+
+        .surah-premium-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            padding: 24px 20px;
+            border-radius: 18px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+
+        .surah-premium-card:hover {
+            transform: translateY(-8px);
+            background: var(--card-hover);
+            border-color: var(--primary);
+            box-shadow: 0 15px 35px rgba(56, 189, 248, 0.15);
+        }
+
+        .card-num-badge {
+            font-size: 0.85rem;
+            color: var(--gold);
+            font-weight: 600;
+            background: rgba(251, 191, 36, 0.08);
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 12px;
+            border: 1px solid rgba(251, 191, 36, 0.15);
+        }
+
+        .surah-title-ar {
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
+            transition: 0.3s;
+        }
+
+        .surah-premium-card:hover .surah-title-ar {
+            color: var(--primary);
+            text-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+        }
+
+        /* شريط التلاوة السفلي والمشغل */
+        .premium-player-dock {
+            position: fixed;
+            bottom: 0; left: 0; right: 0;
+            background: rgba(9, 15, 32, 0.85);
+            backdrop-filter: blur(20px);
+            padding: 20px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 -15px 40px rgba(0,0,0,0.7);
+            border-top: 2px solid var(--primary);
+            gap: 14px;
+            z-index: 9999;
+        }
+
+        .player-status-text {
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: var(--text-main);
+            font-family: 'Cairo', sans-serif;
+            text-align: center;
+        }
+
+        .player-status-text strong {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 700px;
+            height: 40px;
+            border-radius: 30px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 25px;
+            color: var(--text-sub);
+            font-size: 0.9rem;
+            text-align: center;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            border-top: 1px solid rgba(255,255,255,0.02);
+            width: 100%;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- منطقة هوية المطور يوسف عويس الخرافية المعدلة بالأيقونات المضيئة -->
+    <div class="developer-premium-zone">
+        <div class="developer-signature">
+            <i class="fa-solid : 2026-07-10 : fa-laptop-code"></i>
+            <span>تطوير وإبداع المطور: يوسف عويس</span>
+            <i class="fa-solid : 2026-07-10 : fa-code"></i>
+        </div>
+    </div>
+
+    <!-- واجهة الكلام البليغ المطور -->
+    <div class="header-section">
+        <h1>الجامع الصوتي للقرآن الكريم</h1>
+        <p>منصة تفاعلية متطورة توفر تلاوات مباركة عذبة للمصحف الشريف بأعلى جودة صوتية رقمية ملائمة لجميع الأجهزة</p>
+    </div>
+
+    <!-- لوحة التصفح والتحكم -->
+    <div class="dashboard-controls">
+        <div class="input-wrapper">
+            <label for="reciterSelect">فضيلة المقرئ</label>
+            <select id="reciterSelect" onchange="changeReciter()">
+                <option value="https://server11.mp3quran.net/yasser/">الشيخ ياسر الدوسري</option>
+                <option value="https://server10.mp3quran.net/minsh/">الشيخ محمد صديق المنشاوي</option>
+                <option value="https://server7.mp3quran.net/basit/">الشيخ عبد الباسط عبد الصمد</option>
+                <option value="https://server12.mp3quran.net/maher/">الشيخ ماهر المعيقلي</option>
+                <option value="https://server8.mp3quran.net/afs/">الشيخ مشاري راشد العفاسي</option>
+                <option value="https://server7.mp3quran.net/shur/">الشيخ سعود الشريم</option>
+                <option value="https://server10.mp3quran.net/ajm/">الشيخ أحمد بن علي العجمي</option>
+                <option value="https://server7.mp3quran.net/sds/">الشيخ عبد الرحمن السديس</option>
+            </select>
+        </div>
+        
+        <div class="input-wrapper">
+            <label for="searchInput">الفهرس الذكي للسور</label>
+            <input type="text" id="searchInput" class="custom-search" placeholder="ابحث عن السورة المباركة..." oninput="filterSurahs()">
+        </div>
+    </div>
+
+    <!-- شبكة السور الفاخرة -->
+    <div class="quran-grid" id="surahContainer"></div>
+
+    <!-- وحدة تشغيل الصوت السحابية المحسنة -->
+    <div class="premium-player-dock">
+        <div class="player-status-text" id="playerInfo">يرجى اختيار سورة كريمة لبدء البث الفوري</div>
+        <audio id="audioPlayer" controls autoplay></audio>
+    </div>
+
+    <footer>
+        حقوق التصميم والبرمجة محفوظة لـ المطور يوسف عويس © 2026
+    </footer>
+
+    <script>
+        const surahs = [
+            "الفاتحة", "البقرة", "آل عمران", "النساء", "المائدة", "الأنعام", "الأعراف", "الأنفال", "التوبة", "يونس", "هود", 
+            "يوسف", "الرعد", "إبراهيم", "الحجر", "النحل", "الإسراء", "الكهف", "مريم", "طه", "الأنبياء", "الحج", "المؤمنون", 
+            "النور", "الفرقان", "الشعراء", "النمل", "القصص", "العنكبوت", "الروم", "لقمان", "السجدة", "الأحزاب", "سبأ", 
+            "فاطر", "يس", "الصافات", "ص", "الزمر", "غافر", "فصلت", "الشورى", "الزخرف", "الدخان", "الجاثية", "الأحقاف", 
+            "محمد", "الفتح", "الحجرات", "ق", "الذاريات", "الطور", "النجم", "القمر", "الرحمن", "الواقعة", "الحديد", "المجادلة", 
+            "الحشر", "الممتحنة", "الصف", "الجمعة", "المنافقون", "التغابن", "الطلاق", "التحريم", "الملك", "القلم", "الحاقة", 
+            "المعارج", "نوح", "الجن", "المزمل", "المدثر", "القيامة", "الإنسان", "المرسلات", "النبأ", "النازعات", "عبس", 
+            "التكوير", "الانفطار", "المطففين", "الانشقاق", "البروج", "الطارق", "الأعلى", "الغاشية", "الفجر", "البلد", "الشمس", 
+            "الليل", "الضحى", "الشرح", "التين", "العلق", "القدر", "البينة", "الزلزلة", "العاديات", "القارعة", "التكاثر", 
+            "العصر", "الهمزة", "الفيل", "قريش", "الماعون", "الكوثر", "الكافرون", "النصر", "المسد", "الإخلاص", "الفلق", "الناس"
+        ];
+
+        const container = document.getElementById('surahContainer');
+        const audioPlayer = document.getElementById('audioPlayer');
+        const playerInfo = document.getElementById('playerInfo');
+        const reciterSelect = document.getElementById('reciterSelect');
+
+        function displaySurahs(filterText = '') {
+            container.innerHTML = '';
+            surahs.forEach((name, index) => {
+                if (name.includes(filterText)) {
+                    const surahNum = index + 1;
+                    const formattedNum = String(surahNum).padStart(3, '0');
+                    
+                    const card = document.createElement('div');
+                    card.className = 'surah-premium-card';
+                    card.onclick = () => playSurah(formattedNum, name);
+                    
+                    card.innerHTML = `
+                        <span class="card-num-badge">الترتيب: ${surahNum}</span>
+                        <h3 class="surah-title-ar">سورة ${name}</h3>
+                    `;
+                    container.appendChild(card);
+                }
+            });
+        }
+
+        function filterSurahs() {
+            const query = document.getElementById('searchInput').value.trim();
+            displaySurahs(query);
+        }
+
+        function playSurah(num, name) {
+            const serverUrl = reciterSelect.value;
+            const audioUrl = `${serverUrl}${num}.mp3`;
+            const currentReciterName = reciterSelect.options[reciterSelect.selectedIndex].text;
+            
+            audioPlayer.src = audioUrl;
+            audioPlayer.play();
+            playerInfo.innerHTML = `📖 يتلى الآن: سورة <strong>${name}</strong> برواية تلاوة <strong>${currentReciterName}</strong>`;
+        }
+
+        function changeReciter() {
+            playerInfo.innerHTML = "تم تحديث اختيار القارئ. يرجى اختيار السورة المباركة للبدء فوراً.";
+            audioPlayer.src = "";
+        }
+
+        displaySurahs();
+    </script>
+</body>
+</html>
